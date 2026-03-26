@@ -2,7 +2,7 @@
 
 A Java-based project demonstrating incremental software engineering challenges including fair request handling and inventory consistency.
 
-### Use Case 4
+### Use Case 8
 #### Goal: Confirm booking requests by assigning unique room IDs while ensuring inventory consistency.
 
 #### Concept: Uniqueness Enforcement. Uses a Set<String> to store allocated room IDs, preventing the same room from being assigned twice.
@@ -17,7 +17,7 @@ A Java-based project demonstrating incremental software engineering challenges i
 ### Compilation & Execution
 1. **Compile the classes:**
    ```bash
-   javac RoomAllocationService.java
+   javac UseCase8BookingHistory.java
 2. **Run the program**
     ```bash
-   java RoomAllocationService
+   java UseCase8BookingHistory
